@@ -22,3 +22,9 @@ My thinking is to use the ESP32 camera and mount it on the spoiler of the drift 
 To be able to look around my idea is to put an imu on the headset (or something to read yaw and pitch) and be able to wirelessly control two servos on the car. ![IMG_7528.jpeg](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDE3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--6d230350dfe7251684322b0ed90b03e91e6bbf55/IMG_7528.jpeg)
   
 
+## 10/22/2025 - Started coding  
+
+I was going to use an ai thinker esp32 camera module (left in photo) but was having issues with the communication with the board, so I used a esp32-s3 that I already had (right in photo) and got the livestream to work but it is not the best quality. I’m looking at different model cameras to try. Thinking about just trying a different ai thinker esp32. 
+![IMG_7533.jpeg](https://blueprint.hackclub.com/user-attachments/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NDU2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--cc9bb2fc7d0cc55f296cc90b4bb3ad4521d34416/IMG_7533.jpeg)
+  
+
